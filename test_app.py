@@ -8,3 +8,6 @@ def test_subtrai():
 
 def test_multiplica():
     assert multiplica(3, 4) == 12
+
+def test_divide():
+    assert divide(10, 2) == 5.0
